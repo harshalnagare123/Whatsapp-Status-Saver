@@ -2,9 +2,16 @@
 
 A Flutter-based Android application that allows users to save and view WhatsApp statuses (images and videos) directly from their device.
 
-## 📋 Overview
+## 📋 Overview and Screenshots
 
 WhatsApp Status Saver is a convenient mobile application built with Flutter that enables users to browse, view, and save WhatsApp statuses from their device. The app provides an intuitive interface with separate sections for images and videos, making it easy to manage and preserve your favorite statuses.
+
+<img width="120" height="260" alt="Apple iPhone 11 Pro Max Screenshot 1" src="https://github.com/user-attachments/assets/1e643f9a-b74c-460d-b4f6-55e938185a8d" />
+<img width="120" height="260" alt="Apple iPhone 11 Pro Max Screenshot 2" src="https://github.com/user-attachments/assets/55fe3668-060e-49e6-8639-a2453b4fcfa2" />
+<img width="120" height="260" alt="Apple iPhone 11 Pro Max Screenshot 3" src="https://github.com/user-attachments/assets/dc709237-3bd4-4b58-ba4f-4d0f21116702" />
+<img width="120" height="260" alt="Apple iPhone 11 Pro Max Screenshot 4" src="https://github.com/user-attachments/assets/625d7081-5136-49a6-a624-8b94a88dc5c4" />
+<img width="120" height="260" alt="Apple iPhone 11 Pro Max Screenshot 5" src="https://github.com/user-attachments/assets/480b54e3-5d10-4fe8-a5a2-843288b9175a" />
+<img width="120" height="260" alt="Apple iPhone 11 Pro Max Screenshot 6" src="https://github.com/user-attachments/assets/d59184c2-054a-4cd9-8a89-993728bc35c2" />
 
 ## ✨ Key Features
 
@@ -48,27 +55,7 @@ Whatsapp-Status-Saver/
 └── README.md                   # This file
 ```
 
-## 🛠️ Technologies & Dependencies
-
-- **Flutter SDK**: Cross-platform mobile app framework
-- **Dart**: Programming language
-- **Material Design**: UI/UX design system
-
-### Main Dependencies:
-- `path_provider`: Access device file system paths
-- `permission_handler`: Request and check storage permissions
-- `video_player`: Play video statuses
-- `gallery_saver`: Save media to device gallery
-
 ## 📦 Installation
-
-### Prerequisites
-
-1. **Flutter SDK** (Latest stable version)
-   - [Install Flutter](https://docs.flutter.dev/get-started/install)
-2. **Android Studio** or **VS Code** with Flutter extensions
-3. **Android SDK** (API Level 21 or higher)
-4. **Java JDK** (11 or higher)
 
 ### Setup Steps
 
@@ -95,27 +82,6 @@ Whatsapp-Status-Saver/
    flutter run
    ```
 
-## 🔨 Build Instructions
-
-### Build APK (Debug)
-```bash
-flutter build apk --debug
-```
-
-### Build APK (Release)
-```bash
-flutter build apk --release
-```
-
-### Build App Bundle (For Google Play)
-```bash
-flutter build appbundle --release
-```
-
-The output files will be located in:
-- APK: `build/app/outputs/flutter-apk/`
-- App Bundle: `build/app/outputs/bundle/release/`
-
 ## 📱 How to Use
 
 1. **Install the app** on your Android device
@@ -139,99 +105,16 @@ The app requires the following Android permissions:
 
 - `READ_EXTERNAL_STORAGE`: To read WhatsApp status files
 - `WRITE_EXTERNAL_STORAGE`: To save statuses to device
-- `MANAGE_EXTERNAL_STORAGE` (Android 11+): For accessing status directory
+- `MANAGE_EXTERNAL_STORAGE`: For accessing status directory
 
-These permissions are declared in `android/app/src/main/AndroidManifest.xml`
-
-## 🧪 Testing
-
-Run unit and widget tests:
-```bash
-flutter test
-```
-
-## 🤝 Contributing
-
-Contributions are welcome! Here's how you can help:
-
-1. **Fork the repository**
-2. **Create a feature branch**
-   ```bash
-   git checkout -b feature/AmazingFeature
-   ```
-3. **Commit your changes**
-   ```bash
-   git commit -m 'Add some AmazingFeature'
-   ```
-4. **Push to the branch**
-   ```bash
-   git push origin feature/AmazingFeature
-   ```
-5. **Open a Pull Request**
-
-### Contribution Guidelines
-
-- Follow Flutter/Dart style guidelines
-- Write clear commit messages
-- Add tests for new features
-- Update documentation as needed
-- Ensure code passes `flutter analyze`
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
-```
-MIT License
-
-Copyright (c) 2025 Harshal Nagare
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
-```
-
-## 👨‍💻 Author
-
-**Harshal Nagare**
-- GitHub: [@harshalnagare123](https://github.com/harshalnagare123)
-
-## 🙏 Acknowledgments
-
-- Flutter team for the amazing framework
-- Material Design for UI/UX guidelines
-- All contributors and users of this project
-- WhatsApp for creating the status feature
 
 ## 📞 Support
 
-If you encounter any issues or have questions:
+If you like this project, please give it a ⭐️! It helps others discover the project.
 
-- **Open an Issue**: [GitHub Issues](https://github.com/harshalnagare123/Whatsapp-Status-Saver/issues)
-- **Discussions**: Feel free to start a discussion for feature requests
-
-## ⚠️ Disclaimer
-
-This app is designed for personal use only. Please respect the privacy of others and only save statuses with permission from the original content creators. The developers are not responsible for any misuse of this application.
-
-## 🌟 Show Your Support
-
-If you find this project helpful, please consider giving it a ⭐ on GitHub!
+For questions or support, please open an issue in the GitHub repository.
 
 ---
 
-**Made with ❤️ using Flutter**
+  **Note**: Fill out all required credentials before running the application.
+
